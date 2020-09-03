@@ -1,0 +1,1 @@
+Click this [link](https://github.com/LoYungSum/Classroom-Enhancement/releases/download/v1.0.1/classroom_enhancement_by_sunnylo-1.0.1-an+fx.xpi) and you are done.
